@@ -1,0 +1,22 @@
+{
+  "name": "sl2-plugin",
+  "version": "2.0.0",
+  "description": "SL2 - Custom login system for SCML websites",
+  "main": "sl2.php",
+  "scripts": {
+    "build": "node build.js",
+    "clean": "rm -rf dist node_modules"
+  },
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "login",
+    "authentication",
+    "scml"
+  ],
+  "author": "DISTI/SCML",
+  "license": "GPL-2.0+",
+  "devDependencies": {
+    "archiver": "^7.0.1"
+  }
+}

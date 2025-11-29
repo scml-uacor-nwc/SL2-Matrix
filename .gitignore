@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build output
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Backups
+*.bak
+*.backup
+*~
+
+# AI
+*.code-search
+*.ai
+*.gptcache
+*.llmcache
+*.vectorembed
+*.claude
+*.mistral
+*.gemini
+*.bard
+*.chat
+*.copilot
+*.huggingface
+*.openai
+*.anthropic
+*.ai-assistant
+*.ai-history
